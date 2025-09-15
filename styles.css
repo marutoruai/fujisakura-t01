@@ -96,6 +96,11 @@ h2 {
     color: var(--base-color);
 }
 
+.logo img, .footer-logo img {
+    height: 1em;
+    width: auto;
+}
+
 /* --- Hero Section --- */
 .hero {
     position: relative;
@@ -114,7 +119,7 @@ h2 {
     left: 0;
     width: 100%;
     height: 100%;
-    z-index: -2;
+    z-index: 1;
 }
 
 .hero-background::after {
@@ -125,13 +130,19 @@ h2 {
     width: 100%;
     height: 100%;
     background: rgba(10, 31, 68, 0.5);
-    z-index: -1;
+    z-index: 2;
 }
 
+.hero-background picture,
 .hero-background img {
     width: 100%;
     height: 100%;
     object-fit: cover;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 3;
 }
 
 .hero-content h1 {
